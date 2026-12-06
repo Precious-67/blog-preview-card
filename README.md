@@ -30,7 +30,7 @@ Users should be able to:
 
 ### Links
 
-- Live Site URL: [Live site for blog preview card]([https://your-live-site-url.com](https://precious-67.github.io/blog-preview-card/))
+- Live Site URL: [Live site for blog preview card](https://precious-67.github.io/blog-preview-card/)
 
 ## My process
 
