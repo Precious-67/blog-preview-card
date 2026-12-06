@@ -1,4 +1,4 @@
-/* ---------- Fonts (from the starter files) ---------- */
+/* Fonts (from the starter files)  */
 @font-face {
   font-family: "Figtree";
   src: url("./assets/fonts/Figtree-Medium.ttf") format("truetype");
@@ -13,7 +13,7 @@
   font-display: swap;
 }
 
-/* ---------- Design tokens ---------- */
+/* Design tokens */
 :root {
   --yellow: hsl(47, 88%, 63%);
   --white: hsl(0, 0%, 100%);
@@ -30,7 +30,7 @@
   --fs-small: clamp(0.75rem, 0.71rem + 0.2vw, 0.875rem);   /* 12px -> 14px */
 }
 
-/* ---------- Reset ---------- */
+/* Reset */
 *,
 *::before,
 *::after {
@@ -43,7 +43,7 @@ img {
   max-width: 100%;
 }
 
-/* ---------- Page ---------- */
+/* Page */
 body {
   min-height: 100vh;
   display: flex;
@@ -59,7 +59,7 @@ body {
   color: var(--gray-950);
 }
 
-/* ---------- Card ---------- */
+/* Card */
 .card {
   width: 100%;
   max-width: 24rem; /* 384px on desktop; shrinks to fit on mobile */
@@ -145,7 +145,7 @@ body {
   font-weight: 800;
 }
 
-/* ---------- Attribution ---------- */
+/*Attribution */
 .attribution {
   font-size: 0.6875rem;
   text-align: center;
@@ -154,4 +154,10 @@ body {
 .attribution a {
   color: var(--gray-950);
   font-weight: 800;
+}
+/* Turn off the colour animation for people who prefer less motion */
+@media (prefers-reduced-motion: reduce) {
+  .card__title a {
+    transition: none;
+  }
 }
