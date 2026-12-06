@@ -1,14 +1,14 @@
 /* Fonts (from the starter files)  */
 @font-face {
   font-family: "Figtree";
-  src: url("./assets/fonts/Figtree-Medium.ttf") format("truetype");
+  src: url("./Figtree-Medium.ttf");
   font-weight: 500;
   font-display: swap;
 }
 
 @font-face {
   font-family: "Figtree";
-  src: url("./assets/fonts/Figtree-ExtraBold.ttf") format("truetype");
+  src: url("./Figtree-ExtraBold.ttf");
   font-weight: 800;
   font-display: swap;
 }
