@@ -79,6 +79,6 @@ I used Claude, an AI assistant, to help build this project and to explain the co
 
 ## Author
 
-- Frontend Mentor - [@yourusername](https://www.frontendmentor.io/profile/yourusername)
-- GitHub - [@yourusername](https://github.com/yourusername)
+- Frontend Mentor - [Precious-67](https://www.frontendmentor.io/profile/Precious-67)
+- GitHub - [Precious-67](https://github.com/Precious-67)
 - Name - Akinola Pelumi Precious
