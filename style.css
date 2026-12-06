@@ -1,0 +1,157 @@
+/* ---------- Fonts (from the starter files) ---------- */
+@font-face {
+  font-family: "Figtree";
+  src: url("./assets/fonts/Figtree-Medium.ttf") format("truetype");
+  font-weight: 500;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Figtree";
+  src: url("./assets/fonts/Figtree-ExtraBold.ttf") format("truetype");
+  font-weight: 800;
+  font-display: swap;
+}
+
+/* ---------- Design tokens ---------- */
+:root {
+  --yellow: hsl(47, 88%, 63%);
+  --white: hsl(0, 0%, 100%);
+  --gray-500: hsl(0, 0%, 42%);
+  --gray-950: hsl(0, 0%, 7%);
+
+  --radius: 20px;
+  --shadow: 8px 8px 0 var(--gray-950);
+
+  /* Fluid font sizes: smaller on mobile, larger on desktop, no media queries.
+     clamp(min, preferred, max) — scales between ~375px and ~1440px wide screens. */
+  --fs-title: clamp(1.25rem, 1.15rem + 0.45vw, 1.5rem);   /* 20px -> 24px */
+  --fs-body: clamp(0.875rem, 0.83rem + 0.2vw, 1rem);       /* 14px -> 16px */
+  --fs-small: clamp(0.75rem, 0.71rem + 0.2vw, 0.875rem);   /* 12px -> 14px */
+}
+
+/* ---------- Reset ---------- */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+/* ---------- Page ---------- */
+body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2rem;
+  padding: 1.5rem;
+  background-color: var(--yellow);
+  font-family: "Figtree", sans-serif;
+  font-weight: 500;
+  font-size: var(--fs-body);
+  color: var(--gray-950);
+}
+
+/* ---------- Card ---------- */
+.card {
+  width: 100%;
+  max-width: 24rem; /* 384px on desktop; shrinks to fit on mobile */
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  padding: 1.5rem;
+  background-color: var(--white);
+  border: 1px solid var(--gray-950);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+
+.card__image {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+}
+
+.card__content {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.75rem;
+}
+
+.card__tag {
+  padding: 0.25rem 0.75rem;
+  background-color: var(--yellow);
+  border-radius: 4px;
+  font-size: var(--fs-small);
+  font-weight: 800;
+}
+
+.card__date {
+  font-size: var(--fs-small);
+}
+
+.card__title {
+  font-size: var(--fs-title);
+  font-weight: 800;
+  line-height: 1.5;
+}
+
+.card__title a {
+  color: inherit;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+/* Hover + focus states (the one user story in the brief) */
+.card__title a:hover,
+.card__title a:focus-visible {
+  color: var(--yellow);
+}
+
+.card__title a:focus-visible {
+  outline: 2px dashed var(--gray-950);
+  outline-offset: 4px;
+  border-radius: 2px;
+}
+
+.card__text {
+  color: var(--gray-500);
+  line-height: 1.5;
+}
+
+.card__author {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.card__avatar {
+  width: 2rem;
+  height: 2rem;
+  border-radius: 50%;
+  background-color: var(--gray-500); /* fallback circle if image is missing */
+}
+
+.card__author-name {
+  font-size: var(--fs-small);
+  font-weight: 800;
+}
+
+/* ---------- Attribution ---------- */
+.attribution {
+  font-size: 0.6875rem;
+  text-align: center;
+}
+
+.attribution a {
+  color: var(--gray-950);
+  font-weight: 800;
+}
